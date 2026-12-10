@@ -2,10 +2,6 @@
 
 <div align="center">
 
-# ARITRA SARKAR
-
-> Technical founder
-
 <p align="center">
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=aritrasarkar1203"><img src="https://www.gitskins.com/api/section/hero?username=aritrasarkar1203&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F148987822%3Fu%3D4b2b9832fd1003e0197a9f000d1bc045163fb77d%26v%3D4" alt="aritrasarkar1203 hero visual" /></a>
 </p>
